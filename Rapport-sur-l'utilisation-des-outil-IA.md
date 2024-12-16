@@ -5,9 +5,9 @@
 
 **ChatGPT** :
 
-    - **Génération de code** : Utilisé pour générer les squelettes de fonctions et modules. Par exemple, la fonction `consolider` a été générée en utilisant ChatGPT.
-    - **Correction d'erreurs** : Lors de l'exécution des tests, des erreurs ont été identifiées et corrigées avec l'aide de ChatGPT.
-    - **Documentation** : ChatGPT a aidé à structurer et rédiger la documentation du projet.
+- **Génération de code** : Utilisé pour générer les squelettes de fonctions et modules. Par exemple, la fonction `consolider` a été générée en utilisant ChatGPT.
+- **Correction d'erreurs** : Lors de l'exécution des tests, des erreurs ont été identifiées et corrigées avec l'aide de ChatGPT.
+- **Documentation** : ChatGPT a aidé à structurer et rédiger la documentation du projet.
 
 
 ## Expérience
