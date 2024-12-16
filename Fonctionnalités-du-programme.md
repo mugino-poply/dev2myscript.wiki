@@ -1,29 +1,47 @@
-# Fonctionnalités du Programme
+# Fonctionnalités SMART du programme
 
-Ce programme de gestion de produits inclut les fonctionnalités suivantes, définies selon les critères SMART (Spécifiques, Mesurables, Atteignables, Réalistes, et Temporellement définies).
+Voici les fonctionnalités définies selon l'approche SMART (Spécifiques, Mesurables, Atteignables, Pertinentes et Temporellement définies) :
 
-## Consolidation des Données de Produits
+---
 
-- **Spécifique** : Fusionner plusieurs fichiers CSV contenant des données de produits en un seul fichier consolidé.
-- **Mesurable** : Le nombre de fichiers fusionnés et le nombre total de lignes dans le fichier de sortie.
-- **Atteignable** : Implémentation via une fonction qui lit, traite et écrit les données.
-- **Réaliste** : Utilisation de bibliothèques Python comme pandas pour gérer les fichiers CSV.
-- **Temporel** : La consolidation doit se faire en quelques secondes à quelques minutes, selon la taille des fichiers.
+## 1. Consolidation de fichiers CSV
 
-## Recherche de Produits par Catégorie
+- **Spécifique** : Combiner plusieurs fichiers CSV fournis par l'utilisateur en un seul fichier consolidé.
+- **Mesurable** : Vérifier que tous les fichiers en entrée sont lus, et que le fichier de sortie contient exactement la somme des lignes des fichiers d'entrée.
+- **Atteignable** : Prendre en charge n'importe quel nombre de fichiers CSV valides, même s'ils sont vides ou partiellement remplis.
+- **Pertinent** : Automatiser le processus de consolidation pour éviter un travail manuel fastidieux.
+- **Temporel** : Le processus doit s'exécuter en moins de 5 secondes pour 10 fichiers CSV de taille standard (1000 lignes chacun).
 
-- **Spécifique** : Rechercher et afficher les produits d'une catégorie spécifique à partir d'un fichier CSV.
-- **Mesurable** : Le nombre de produits trouvés pour une catégorie donnée.
-- **Atteignable** : Implémentation via une fonction de recherche filtrant les données par catégorie.
-- **Réaliste** : Utilisation de pandas pour filtrer les DataFrames.
-- **Temporel** : La recherche doit se faire en quelques secondes.
+---
 
-## Génération de Rapports Récapitulatifs
+## 2. Génération de rapports
 
-- **Spécifique** : Générer des rapports récapitulatifs avec des statistiques agrégées des produits.
-- **Mesurable** : Le nombre de lignes dans le rapport et les statistiques calculées.
-- **Atteignable** : Implémentation via une fonction qui analyse les données et génère un rapport.
-- **Réaliste** : Utilisation de pandas pour l'analyse des données et la génération de rapports.
-- **Temporel** : La génération du rapport doit se faire en quelques secondes à quelques minutes.
+- **Spécifique** : Produire différents types de rapports (`summary`, `detailed`, etc.) en fonction des options spécifiées.
+- **Mesurable** : Générer un fichier rapport contenant les informations demandées (nombre de lignes, statistiques, etc.).
+- **Atteignable** : Supporter les formats standards pour les rapports (CSV, JSON, ou affichage terminal).
+- **Pertinent** : Fournir des données lisibles pour aider les utilisateurs à prendre des décisions basées sur leurs données.
+- **Temporel** : Générer un rapport complet en moins de 2 secondes pour des ensembles de données de 1000 lignes.
 
-Ces fonctionnalités permettent une gestion efficace des données de produits, facilitant leur consolidation, leur recherche et leur analyse.
+---
+
+## 3. Recherches automatisées
+
+- **Spécifique** : Effectuer une recherche dans les données en fonction de mots-clés ou de requêtes.
+- **Mesurable** : Retrouver toutes les lignes pertinentes dans un fichier CSV correspondant à la requête utilisateur.
+- **Atteignable** : Supporter les requêtes simples (texte exact) et étendre à des recherches avancées (expressions régulières) si nécessaire.
+- **Pertinent** : Accélérer l'identification de données importantes sans devoir examiner manuellement un fichier.
+- **Temporel** : Retourner les résultats en moins d'une seconde pour un fichier de 1000 lignes.
+
+---
+
+## 4. Documentation claire
+
+- **Spécifique** : Fournir une documentation facile à suivre pour l'installation, l'utilisation et les tests.
+- **Mesurable** : Contenir un README avec des exemples d'utilisation pour chaque fonctionnalité clé.
+- **Atteignable** : Écrire la documentation en Markdown avec des étapes claires et des instructions.
+- **Pertinent** : Permettre aux utilisateurs de tirer rapidement parti du programme sans assistance.
+- **Temporel** : Livrer la documentation avec chaque version stable du programme.
+
+---
+
+Ces fonctionnalités assurent que le programme est pratique, fiable et bien documenté pour répondre aux besoins des utilisateurs.
